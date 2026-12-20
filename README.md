@@ -2,6 +2,8 @@
 
 Eight native 4K painted scenes carry you from Bag End across Middle-earth to the Grey Havens — and back to an Oxford study desk by lamplight. Six scenes open with silent native 4K animated intros that land cleanly on the exact still, while Rivendell and Beorn's Hall flow continuously as seamless native 4K ambient loops.
 
+▶ **[Watch all 8 animations live at once](https://crueber.github.io/omarchy-middle-earth-theme/)** (interactive 4×2 live gallery with click-to-expand native 4K lightbox)
+
 ![All eight scenes of Middle-earth for Omarchy](screenshots/middle-earth.webp)
 
 ## Scenes
